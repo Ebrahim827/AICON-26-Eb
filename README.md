@@ -4,7 +4,7 @@ A modern, responsive landing page for **AICON'26**, built with React, Vite and T
 CSS. The design pulls its palette directly from the official AICON'26 color system and
 logo mark.
 
-**Live site:** _add your deployed Vercel URL here after deploying_
+**Live site:** 
 
 ---
 
@@ -16,7 +16,7 @@ logo mark.
 | Styling    | Tailwind CSS 3                            |
 | Icons      | lucide-react                              |
 | Fonts      | Space Grotesk (display), Inter (body), JetBrains Mono (data/labels) |
-| Hosting    | Vercel (or Netlify / GitHub Pages)        |
+| Hosting    | Vercel        |
 
 No backend — the registration form is a client-side flow ready to be wired to a
 form provider (see [Registration form](#registration-form) below).
