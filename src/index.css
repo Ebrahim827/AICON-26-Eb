@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #14161A;
+}
+
+::selection {
+  background: #FCDC58;
+  color: #14161A;
+}
+
+:focus-visible {
+  outline: 3px solid #FCDC58;
+  outline-offset: 2px;
+}
+
+.eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+}
+.reveal.is-visible {
+  animation: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* diagonal beam divider used between sections, echoes the logo's yellow slash */
+.beam-divider {
+  height: 6px;
+  width: 100%;
+  background: repeating-linear-gradient(
+    115deg,
+    #FCDC58 0px,
+    #FCDC58 22px,
+    transparent 22px,
+    transparent 40px
+  );
+}
+
+.noise-grid {
+  background-image:
+    linear-gradient(rgba(253, 248, 233, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(253, 248, 233, 0.06) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.card-hover {
+  transition: transform 0.35s cubic-bezier(0.16,1,0.3,1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+}
+
+/* custom scrollbar accents */
+::-webkit-scrollbar { height: 8px; width: 10px; }
+::-webkit-scrollbar-track { background: #FDF8E9; }
+::-webkit-scrollbar-thumb { background: #1532B1; border-radius: 8px; }
